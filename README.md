@@ -14,7 +14,7 @@
 
 ### 🛠️ Tech Stack
 
-**Languages:** JavaScript, TypeScript, Java, Dart, C#, C, Python
+**Languages:** JavaScript, TypeScript, Java, Dart, C#, C, Python, PHP
 
 **Frameworks & Libraries:** React, Flutter, Node.js
 
